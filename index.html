@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OnePlusThree - Fashion for All</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Special+Gothic+Expanded+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <meta name="description" content="Discover the latest collection of apparel including casual t-shirts, comfy hoodies, and light jackets at OnePlusThree Apparel.">
+    <meta name="keywords" content="fashion, apparel, t-shirts, hoodies, jackets, casual wear, trendy clothes, online shopping">
+    <meta name="author" content="OnePlusThree Apparel">
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-XXXXXXXX-X"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}a
+        gtag('js', new Date());
+        gtag('config', 'UA-XXXXXXXX-X');
+    </script>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="#">OnePlusThree Apparel</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#about-us">About Us</a></li>
+                <li><a href="#contact-us">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Discover Your Style with OnePlusThree</h1>
+            <p>Fashion that speaks for itself</p>
+            <a href="#shop" class="cta-btn">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Product Showcase -->
+    <section id="shop" class="product-showcase">
+        <div class="product-card">
+            <img src="https://cdn.store-assets.com/s/706003/i/77972986.jpeg?width=1024&format=webp" alt="OPT Football Jersey (Army Green)" class="product-img">
+            <h3>OPT Football Jersey (Army Green)</h3>
+            <p class="product-price">RM 99.90</p>
+            <button class="add-to-cart-btn" onclick="addToCart('OPT Football Jersey (Army Green)', 99.90)">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="https://cdn.store-assets.com/s/706003/i/86308575.jpeg?width=1024&format=webp" alt="One Plus Three Racing Tee (Navy Blue)" class="product-img">
+            <h3>One Plus Three Racing Tee (Navy Blue)</h3>
+            <p class="product-price">RM 149.90</p>
+            <button class="add-to-cart-btn" onclick="addToCart('One Plus Three Racing Tee (Navy Blue)', 149.90)">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="https://cdn.store-assets.com/s/706003/i/89842130.jpeg?width=1024&format=webp" alt="OPT Muscle Tank (Reflective)" class="product-img">
+            <h3>OPT Muscle Tank (Reflective)</h3>
+            <p class="product-price">RM 199.90</p>
+            <button class="add-to-cart-btn" onclick="addToCart('OPT Muscle Tank (Reflective)', 199.90)">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="https://cdn.store-assets.com/s/706003/i/73031946.jpeg?width=1024&format=webp" alt="The Classic Sweatshirt (Black)" class="product-img">
+            <h3>The Classic Sweatshirt (Black)</h3>
+            <p class="product-price">RM 199.90</p>
+            <button class="add-to-cart-btn" onclick="addToCart('The Classic Sweatshirt (Black)', 199.90)">Add to Cart</button>
+        </div>    
+        <div class="product-card">
+            <img src="https://cdn.store-assets.com/s/706003/i/79019318.jpeg?width=1024&format=webp" alt="OPT Horsepower Tee (Washed Black)" class="product-img">
+            <h3>OPT Horsepower Tee (Washed Black)</h3>
+            <p class="product-price">RM 149.90</p>
+            <button class="add-to-cart-btn" onclick="addToCart('OPT Horsepower Tee (Washed Black)', 149.90)">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="https://cdn.store-assets.com/s/706003/i/79005778.jpeg?width=1024&format=webp" alt="Scripted Puff Print Tee (Grey)" class="product-img">
+            <h3>Scripted Puff Print Tee (Grey)</h3>
+            <p class="product-price">RM 149.90</p>
+            <button class="add-to-cart-btn" onclick="addToCart('Scripted Puff Print Tee (Grey)', 149.90)">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="https://cdn.store-assets.com/s/706003/i/79019697.jpeg?width=1024&format=webp" alt="Scripted Puff Print Tee (White)" class="product-img">
+            <h3>Scripted Puff Print Tee (White)</h3>
+            <p class="product-price">RM 149.90</p>
+            <button class="add-to-cart-btn" onclick="addToCart('Scripted Puff Print Tee (White)', 149.90)">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="https://cdn.store-assets.com/s/706003/i/79011472.jpeg?width=1024&format=webp" alt="OPT Horsepower Tee (Beige)" class="product-img">
+            <h3>OPT Horsepower Tee (Beige)</h3>
+            <p class="product-price">RM 149.90</p>
+            <button class="add-to-cart-btn" onclick="addToCart('OPT Horsepower Tee (Beige)', 149.90)">Add to Cart</button>
+        </div>
+    </section>
+
+    <!-- Cart Display-->
+
+  <div id="cart">
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+    <p>Total: RM <span id="total-price">0</span></p>
+    <button id="pay-now-btn">Pay Now</button>
+</div>
+
+</section>
+
+
+    <!-- About Us Section -->
+    <section id="about-us" class="about-us">
+        <div class="about-content">
+            <h2>About Us</h2>
+            <p>
+                At OnePlusThree Apparel, we believe in offering trendy and high-quality fashion items that suit every individual's style. 
+                Whether you’re looking for a casual t-shirt for the weekend, a comfy hoodie for a cozy night, or a stylish jacket for outdoor adventures, 
+                we’ve got you covered. Our team is passionate about fashion and making sure our customers get the best experience with us.
+            </p>
+            <p>
+                Join the OnePlusThree family today and redefine your style with us!
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section id="contact-us" class="contact-us">
+        <div class="contact-content">
+            <h2>Contact Us</h2>
+            <p>We'd love to hear from you! If you have any questions, feel free to reach out to us using the form below.</p>
+            
+            <form action="mailto:your-email@example.com" method="post" enctype="text/plain">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Your Email</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Your Message</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2025 OnePlusThree Apparel. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
